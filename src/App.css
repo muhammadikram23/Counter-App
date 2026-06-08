@@ -1,0 +1,150 @@
+/* 
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  
+}
+
+.card {
+  border: 1px solid black;
+  width: 300px;
+  padding: 10px;
+  text-align: center;
+  border-radius: 15px;
+} */
+
+
+
+/* App.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+
+  /* Animated Gradient Background */
+  background: linear-gradient(
+    -45deg,
+    #0f172a,
+    #1e293b,
+    #312e81,
+    #7c3aed
+  );
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  width: 350px;
+  padding: 40px 30px;
+  border-radius: 24px;
+
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(16px);
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  text-align: center;
+
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.35),
+    inset 0 0 12px rgba(255, 255, 255, 0.08);
+
+  transition: transform 0.4s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px) scale(1.02);
+}
+
+.card h1:first-child {
+  color: #ffffff;
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+.card h1:nth-child(2) {
+  font-size: 6rem;
+  font-weight: 700;
+
+  background: linear-gradient(90deg, #38bdf8, #a855f7, #f472b6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  margin-bottom: 20px;
+
+  transition: all 0.3s ease;
+}
+
+button {
+  border: none;
+  outline: none;
+
+  padding: 14px 28px;
+  margin: 0 10px;
+
+  border-radius: 14px;
+
+  font-size: 1.6rem;
+  font-weight: 600;
+  cursor: pointer;
+
+  color: white;
+
+  transition: all 0.3s ease;
+}
+
+/* Up Button */
+button:first-of-type {
+  background: linear-gradient(135deg, #06b6d4, #3b82f6);
+  box-shadow: 0 6px 18px rgba(59, 130, 246, 0.4);
+}
+
+button:first-of-type:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(59, 130, 246, 0.6);
+}
+
+/* Down Button */
+button:last-of-type {
+  background: linear-gradient(135deg, #ec4899, #8b5cf6);
+  box-shadow: 0 6px 18px rgba(236, 72, 153, 0.4);
+}
+
+button:last-of-type:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(236, 72, 153, 0.6);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* Gradient Animation */
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
